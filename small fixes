@@ -13,3 +13,10 @@
             <p>Book covers and visual storytelling for authors and publishers. Design that earns the reader before they open a page.</p>
             <a href="book-cover-art.html" class="btn-ghost">View Details →</a>
           </div>
+
+
+ <div class="card">
+            <span class="card-icon">📖</span>
+            <h3>Book & Cover Art</h3>
+            <p>Visual storytelling for authors and publishers who want a cover that does the selling for them.</p>
+          </div>
